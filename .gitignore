@@ -1,0 +1,16 @@
+# Only code, instructions, and two empty folder markers are tracked.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/requirements.txt
+!/main.py
+!/windows.spec
+!/src/
+!/src/*.py
+!/tests/
+!/tests/test_*.py
+!/_数据导入/
+!/_数据导入/.gitkeep
+!/_模板库/
+!/_模板库/.gitkeep
